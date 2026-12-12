@@ -1,0 +1,199 @@
+/* ==========================================================================
+ * RuleCheck FinTech Three-Layer Design Tokens
+ * Layer 1: Primitives -> Layer 2: Semantic -> Layer 3: Component & Chart
+ * Zero AI purple/pink gradients; WCAG AA+ contrast verified.
+ * ========================================================================== */
+
+/* === LAYER 1: PRIMITIVES === */
+:root {
+  /* Institutional Slate Neutrals */
+  --primitive-slate-950: #0B1120;
+  --primitive-slate-900: #0F172A;
+  --primitive-slate-850: #162033;
+  --primitive-slate-800: #1E293B;
+  --primitive-slate-700: #26354D;
+  --primitive-slate-600: #3B4F6B;
+  --primitive-slate-500: #64748B;
+  --primitive-slate-400: #A3B3C6;
+  --primitive-slate-300: #CBD5E1;
+  --primitive-slate-200: #E2E8F0;
+  --primitive-slate-50: #F8FAFC;
+
+  /* Brand FinTech Amber Gold (Primary Action) */
+  --primitive-amber-600: #D97706;
+  --primitive-amber-500: #F59E0B;
+  --primitive-amber-400: #FBBF24;
+  --primitive-amber-300: #FCD34D;
+  --primitive-amber-alpha-12: rgba(245, 158, 11, 0.12);
+  --primitive-amber-alpha-24: rgba(245, 158, 11, 0.24);
+
+  /* Technical Precision Cyan (Active Selection & Analytical Series) */
+  --primitive-cyan-600: #0284C7;
+  --primitive-cyan-500: #0EA5E9;
+  --primitive-cyan-400: #38BDF8;
+  --primitive-cyan-300: #7DD3FC;
+  --primitive-cyan-alpha-12: rgba(56, 189, 248, 0.12);
+  --primitive-cyan-alpha-22: rgba(56, 189, 248, 0.22);
+
+  /* Financial Semantic Hues (Bullish Profit / Bearish Loss) */
+  --primitive-emerald-500: #10B981;
+  --primitive-emerald-400: #34D399;
+  --primitive-emerald-300: #6EE7B7;
+  --primitive-emerald-alpha-14: rgba(16, 185, 129, 0.14);
+  --primitive-emerald-alpha-32: rgba(52, 211, 153, 0.32);
+
+  --primitive-crimson-500: #EF4444;
+  --primitive-crimson-400: #FF8080;
+  --primitive-crimson-300: #FCA5A5;
+  --primitive-crimson-alpha-14: rgba(239, 68, 68, 0.14);
+  --primitive-crimson-alpha-35: rgba(248, 113, 113, 0.35);
+
+  --primitive-orange-400: #FB923C;
+  --primitive-overlay-dark: rgba(6, 10, 19, 0.82);
+
+  /* Typography Primitives */
+  --primitive-font-sans: 'Inter', 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --primitive-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Spacing Scale (Density 8/10) */
+  --space-2xs: 2px;
+  --space-xs: 4px;
+  --space-sm: 6px;
+  --space-md: 8px;
+  --space-lg: 12px;
+  --space-xl: 16px;
+  --space-2xl: 24px;
+  --space-3xl: 32px;
+  --space-4xl: 48px;
+
+  /* Radius Scale */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+
+  /* Elevation Shadows (Clean Architectural Depth, No Neon Blur) */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.32);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
+  --shadow-xl: 0 24px 64px rgba(0, 0, 0, 0.58);
+
+  /* Motion & Layout Primitives */
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+  --layout-max-width: 1440px;
+  --header-scroll-offset: 76px;
+  --scrollbar-size: 6px;
+  --chart-price-height: 380px;
+  --chart-equity-height: 260px;
+}
+
+/* === LAYER 2: SEMANTIC TOKENS === */
+:root {
+  /* Surfaces */
+  --color-bg-canvas: var(--primitive-slate-950);
+  --color-bg-surface: var(--primitive-slate-900);
+  --color-bg-elevated: var(--primitive-slate-850);
+  --color-bg-muted: var(--primitive-slate-800);
+  --color-bg-overlay: var(--primitive-overlay-dark);
+
+  /* Foregrounds */
+  --color-fg-primary: var(--primitive-slate-50);
+  --color-fg-secondary: var(--primitive-slate-300);
+  --color-fg-muted: var(--primitive-slate-400);
+  --color-fg-inverse: var(--primitive-slate-950);
+
+  /* Brand & Interactive */
+  --color-primary: var(--primitive-amber-500);
+  --color-primary-hover: var(--primitive-amber-400);
+  --color-primary-subtle: var(--primitive-amber-alpha-12);
+  --color-primary-border: var(--primitive-amber-alpha-24);
+  --color-on-primary: var(--primitive-slate-950);
+
+  --color-accent: var(--primitive-cyan-400);
+  --color-accent-hover: var(--primitive-cyan-300);
+  --color-accent-subtle: var(--primitive-cyan-alpha-12);
+  --color-accent-border: var(--primitive-cyan-alpha-22);
+  --color-on-accent: var(--primitive-slate-950);
+
+  /* Financial Status */
+  --color-profit: var(--primitive-emerald-400);
+  --color-profit-strong: var(--primitive-emerald-500);
+  --color-profit-bg: var(--primitive-emerald-alpha-14);
+  --color-profit-border: var(--primitive-emerald-alpha-32);
+
+  --color-loss: var(--primitive-crimson-400);
+  --color-loss-strong: var(--primitive-crimson-500);
+  --color-loss-bg: var(--primitive-crimson-alpha-14);
+  --color-loss-border: var(--primitive-crimson-alpha-35);
+
+  --color-warning: var(--primitive-amber-400);
+  --color-warning-bg: var(--primitive-amber-alpha-12);
+  --color-warning-border: var(--primitive-amber-alpha-24);
+
+  --color-info: var(--primitive-cyan-300);
+  --color-info-bg: var(--primitive-cyan-alpha-12);
+  --color-info-border: var(--primitive-cyan-alpha-22);
+
+  /* Borders & Focus */
+  --color-border-subtle: var(--primitive-slate-700);
+  --color-border-strong: var(--primitive-slate-600);
+  --color-focus-ring: var(--primitive-amber-500);
+
+  /* Typography Semantic */
+  --font-sans: var(--primitive-font-sans);
+  --font-mono: var(--primitive-font-mono);
+}
+
+/* === LAYER 3: COMPONENT & CHART TOKENS === */
+:root {
+  /* Buttons */
+  --btn-primary-bg: var(--color-primary);
+  --btn-primary-hover: var(--color-primary-hover);
+  --btn-primary-fg: var(--color-on-primary);
+  --btn-secondary-bg: var(--color-bg-elevated);
+  --btn-secondary-hover: var(--color-bg-muted);
+  --btn-secondary-fg: var(--color-fg-primary);
+  --btn-secondary-border: var(--color-border-strong);
+
+  /* Cards & Panels */
+  --card-bg: var(--color-bg-surface);
+  --card-border: var(--color-border-subtle);
+  --card-radius: var(--radius-lg);
+
+  /* Form Controls */
+  --input-bg: var(--color-bg-canvas);
+  --input-border: var(--color-border-subtle);
+  --input-border-hover: var(--color-border-strong);
+  --input-border-focus: var(--color-accent);
+  --input-fg: var(--color-fg-primary);
+  --input-placeholder: var(--color-fg-muted);
+
+  /* Data Tables */
+  --table-header-bg: var(--color-bg-elevated);
+  --table-row-bg: var(--color-bg-surface);
+  --table-row-hover: var(--color-bg-muted);
+  --table-row-selected: var(--color-accent-subtle);
+
+  /* Financial Charts (Resolved at runtime for Canvas / SVG) */
+  --chart-bg: #0F172A;
+  --chart-grid: #1E293B;
+  --chart-border: #26354D;
+  --chart-text: #A3B3C6;
+  --chart-crosshair: #64748B;
+  --chart-label-bg: #162033;
+  --chart-up: #10B981;
+  --chart-down: #EF4444;
+  --chart-strategy: #38BDF8;
+  --chart-strategy-fill-top: rgba(56, 189, 248, 0.28);
+  --chart-strategy-fill-bottom: rgba(56, 189, 248, 0);
+  --chart-benchmark: #94A3B8;
+  --chart-marker-buy: #34D399;
+  --chart-marker-rule: #38BDF8;
+  --chart-marker-tp: #FBBF24;
+  --chart-marker-sl: #FF8080;
+  --chart-marker-end: #CBD5E1;
+}

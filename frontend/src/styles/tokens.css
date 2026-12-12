@@ -1,0 +1,202 @@
+/* ==========================================================================
+ * RuleCheck Cosmic Obsidian & Electric Violet Three-Layer Design Tokens
+ * Fusion: Zapline Cosmic Dark Glass + Web3 EOS Hero + Studio Workspace
+ * Layer 1: Primitives -> Layer 2: Semantic -> Layer 3: Component & Chart
+ * ========================================================================== */
+
+/* === LAYER 1: PRIMITIVES === */
+:root {
+  /* Cosmic Obsidian Neutrals */
+  --primitive-obsidian-950: #050508;
+  --primitive-obsidian-900: #0c0c12;
+  --primitive-obsidian-850: #13131d;
+  --primitive-obsidian-800: #1b1b28;
+  --primitive-obsidian-700: #232334;
+  --primitive-obsidian-600: #34344c;
+  --primitive-obsidian-500: #71717a;
+  --primitive-obsidian-400: #9ca3af;
+  --primitive-obsidian-300: #cbd5e1;
+  --primitive-obsidian-200: #e4e4e7;
+  --primitive-obsidian-50: #ffffff;
+
+  /* Zapline & Web3 EOS Electric Violet */
+  --primitive-violet-700: #7e22ce;
+  --primitive-violet-600: #8b2cf5;
+  --primitive-violet-500: #9d47ff;
+  --primitive-violet-400: #a855f7;
+  --primitive-violet-300: #c084fc;
+  --primitive-violet-200: #e9d5ff;
+  --primitive-violet-alpha-14: rgba(139, 44, 245, 0.14);
+  --primitive-violet-alpha-24: rgba(168, 85, 247, 0.24);
+  --primitive-violet-alpha-38: rgba(168, 85, 247, 0.38);
+
+  /* Trading Semantic Hues (Sharp Bullish Emerald / Bearish Coral) */
+  --primitive-emerald-500: #10b981;
+  --primitive-emerald-400: #34d399;
+  --primitive-emerald-alpha-14: rgba(16, 185, 129, 0.14);
+  --primitive-emerald-alpha-32: rgba(52, 211, 153, 0.32);
+
+  --primitive-crimson-500: #ef4444;
+  --primitive-crimson-400: #f87171;
+  --primitive-crimson-alpha-14: rgba(239, 68, 68, 0.14);
+  --primitive-crimson-alpha-35: rgba(248, 113, 113, 0.35);
+
+  --primitive-amber-400: #fbbf24;
+  --primitive-amber-alpha-14: rgba(251, 191, 36, 0.14);
+  --primitive-amber-alpha-28: rgba(251, 191, 36, 0.28);
+
+  --primitive-overlay-dark: rgba(5, 5, 10, 0.84);
+  --primitive-grid-line: rgba(168, 85, 247, 0.06);
+  --primitive-studio-wash: radial-gradient(ellipse 65% 40% at 50% 0%, rgba(139, 44, 245, 0.14) 0%, rgba(5, 5, 8, 0) 75%);
+
+  /* Typography Primitives */
+  --primitive-font-sans: 'Inter', 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --primitive-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* Spacing Scale */
+  --space-2xs: 2px;
+  --space-xs: 4px;
+  --space-sm: 6px;
+  --space-md: 8px;
+  --space-lg: 12px;
+  --space-xl: 16px;
+  --space-2xl: 24px;
+  --space-3xl: 32px;
+  --space-4xl: 48px;
+
+  /* Radius Scale */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-pill: 9999px;
+
+  /* Elevation Shadows */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.58);
+  --shadow-xl: 0 24px 72px rgba(0, 0, 0, 0.68), 0 0 48px rgba(139, 44, 245, 0.14);
+
+  /* Motion & Layout Primitives */
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --duration-entrance: 550ms;
+  --ease-standard: cubic-bezier(0.16, 1, 0.3, 1);
+  --anim-offset-sm: 10px;
+  --anim-offset-md: 20px;
+  --layout-max-width: 1440px;
+  --header-scroll-offset: 64px;
+  --scrollbar-size: 6px;
+  --grid-cell-size: 36px;
+  --chart-price-height: 360px;
+  --chart-equity-height: 240px;
+  --table-max-height: 400px;
+}
+
+/* === LAYER 2: SEMANTIC TOKENS === */
+:root {
+  /* Cosmic & Matte Obsidian Surfaces */
+  --color-bg-canvas: #0b0b0e;
+  --color-bg-surface: #111116;
+  --color-bg-elevated: #17171f;
+  --color-bg-muted: #1f1f2b;
+  --color-bg-overlay: var(--primitive-overlay-dark);
+
+  /* Foregrounds */
+  --color-fg-primary: var(--primitive-obsidian-50);
+  --color-fg-secondary: var(--primitive-obsidian-300);
+  --color-fg-muted: var(--primitive-obsidian-400);
+  --color-fg-inverse: var(--primitive-obsidian-950);
+
+  /* Action & Accent (Zapline Violet + Web3 EOS White/Violet) */
+  --color-primary: #8b2cf5;
+  --color-primary-hover: #9d47ff;
+  --color-primary-subtle: var(--primitive-violet-alpha-14);
+  --color-primary-border: var(--primitive-violet-alpha-38);
+  --color-on-primary: #ffffff;
+
+  --color-accent: #a855f7;
+  --color-accent-hover: #c084fc;
+  --color-accent-subtle: var(--primitive-violet-alpha-14);
+  --color-accent-border: var(--primitive-violet-alpha-38);
+  --color-on-accent: #ffffff;
+
+  /* Trading Semantic Colors */
+  --color-profit: #34d399;
+  --color-profit-strong: var(--primitive-emerald-500);
+  --color-profit-bg: var(--primitive-emerald-alpha-14);
+  --color-profit-border: var(--primitive-emerald-alpha-32);
+
+  --color-loss: #f87171;
+  --color-loss-strong: var(--primitive-crimson-500);
+  --color-loss-bg: var(--primitive-crimson-alpha-14);
+  --color-loss-border: var(--primitive-crimson-alpha-35);
+
+  --color-warning: var(--primitive-amber-400);
+  --color-warning-bg: var(--primitive-amber-alpha-14);
+  --color-warning-border: var(--primitive-amber-alpha-28);
+
+  --color-info: var(--primitive-violet-300);
+  --color-info-bg: var(--primitive-violet-alpha-14);
+  --color-info-border: var(--primitive-violet-alpha-24);
+
+  /* Borders & Focus */
+  --color-border-subtle: #242432;
+  --color-border-strong: #35354a;
+  --color-focus-ring: #a855f7;
+
+  /* Typography Semantic */
+  --font-sans: var(--primitive-font-sans);
+  --font-mono: var(--primitive-font-mono);
+}
+
+/* === LAYER 3: COMPONENT & CHART TOKENS === */
+:root {
+  /* Buttons */
+  --btn-primary-bg: var(--color-primary);
+  --btn-primary-hover: var(--color-primary-hover);
+  --btn-primary-fg: var(--color-on-primary);
+  --btn-secondary-bg: var(--color-bg-elevated);
+  --btn-secondary-hover: var(--color-bg-muted);
+  --btn-secondary-fg: var(--color-fg-primary);
+  --btn-secondary-border: var(--color-border-strong);
+
+  /* Cards & Panels */
+  --card-bg: var(--color-bg-surface);
+  --card-border: var(--color-border-subtle);
+  --card-radius: var(--radius-lg);
+
+  /* Form Controls */
+  --input-bg: var(--color-bg-canvas);
+  --input-border: var(--color-border-subtle);
+  --input-border-hover: var(--color-border-strong);
+  --input-border-focus: var(--color-accent);
+  --input-fg: var(--color-fg-primary);
+  --input-placeholder: var(--color-fg-muted);
+
+  /* Data Tables */
+  --table-header-bg: var(--color-bg-elevated);
+  --table-row-bg: var(--color-bg-surface);
+  --table-row-hover: var(--color-bg-muted);
+  --table-row-selected: var(--color-accent-subtle);
+
+  /* Financial Charts (Resolved at runtime via themeTokens.ts) */
+  --chart-bg: #111116;
+  --chart-grid: #1c1c26;
+  --chart-border: #242432;
+  --chart-text: #9ca3af;
+  --chart-crosshair: #7e22ce;
+  --chart-label-bg: #13131d;
+  --chart-up: #34d399;
+  --chart-down: #f87171;
+  --chart-strategy: #a855f7;
+  --chart-strategy-fill-top: rgba(168, 85, 247, 0.36);
+  --chart-strategy-fill-bottom: rgba(139, 44, 245, 0);
+  --chart-benchmark: #71717a;
+  --chart-marker-buy: #34d399;
+  --chart-marker-rule: #c084fc;
+  --chart-marker-tp: #fbbf24;
+  --chart-marker-sl: #f87171;
+  --chart-marker-end: #cbd5e1;
+}

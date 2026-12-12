@@ -1,0 +1,174 @@
+@import './styles/tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    scroll-padding-top: var(--header-scroll-offset);
+  }
+
+  html {
+    scroll-padding-top: var(--header-scroll-offset);
+    background-color: var(--color-bg-canvas);
+    color: var(--color-fg-primary);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-bg-canvas);
+    color: var(--color-fg-primary);
+    margin: 0;
+  }
+
+  button,
+  [role='button'],
+  select,
+  summary,
+  a {
+    cursor: pointer;
+  }
+
+  button:disabled,
+  input:disabled,
+  select:disabled,
+  textarea:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: var(--space-2xs) solid var(--color-focus-ring);
+    outline-offset: var(--space-2xs);
+  }
+
+  ::-webkit-scrollbar {
+    width: var(--scrollbar-size);
+    height: var(--scrollbar-size);
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-bg-canvas);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-border-subtle);
+    border-radius: var(--radius-xs);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--color-border-strong);
+  }
+}
+
+@layer components {
+  .btn-fintech-primary {
+    background: linear-gradient(180deg, var(--color-primary-hover) 0%, var(--color-primary) 100%);
+    color: var(--btn-primary-fg);
+    box-shadow: 0 0 22px rgba(139, 44, 245, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: filter var(--duration-fast) ease,
+      box-shadow var(--duration-normal) ease,
+      transform var(--duration-fast) ease;
+  }
+
+  .btn-fintech-primary:hover:not(:disabled) {
+    filter: brightness(1.08);
+    box-shadow: 0 0 30px rgba(168, 85, 247, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  }
+
+  .btn-fintech-primary:active:not(:disabled) {
+    transform: translateY(1px);
+  }
+
+  .btn-fintech-secondary {
+    background-color: var(--btn-secondary-bg);
+    color: var(--btn-secondary-fg);
+    border: 1px solid var(--btn-secondary-border);
+    transition: background-color var(--duration-fast) ease,
+      border-color var(--duration-fast) ease;
+  }
+
+  .btn-fintech-secondary:hover:not(:disabled) {
+    background-color: var(--btn-secondary-hover);
+    border-color: var(--color-accent);
+  }
+
+  .studio-canvas-backdrop {
+    background-color: #0b0b0e;
+    background-image: none;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@keyframes cosmicFadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cosmicFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cosmicPreviewRise {
+  from {
+    opacity: 0;
+    transform: translateY(32px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.anim-hero-nav {
+  animation: cosmicFadeDown 0.6s var(--ease-standard) both;
+}
+
+.anim-hero-headline {
+  animation: cosmicFadeUp 0.72s var(--ease-standard) 0.08s both;
+}
+
+.anim-hero-cta {
+  animation: cosmicFadeUp 0.72s var(--ease-standard) 0.18s both;
+}
+
+.anim-hero-preview {
+  animation: cosmicPreviewRise 0.88s var(--ease-standard) 0.28s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .anim-hero-nav,
+  .anim-hero-headline,
+  .anim-hero-cta,
+  .anim-hero-preview {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

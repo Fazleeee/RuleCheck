@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+pandas
+numpy
+httpx
+pyarrow
+matplotlib
+fpdf2
+pytest

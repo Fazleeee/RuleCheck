@@ -1,0 +1,19 @@
+# Dependencies & build outputs
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.wrangler/
+.wrangler/
+backend/.venv/
+**/__pycache__/
+.pytest_cache/
+
+# Local caches & secrets (never commit .env files)
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+backend/.env
+backend/.env.*
